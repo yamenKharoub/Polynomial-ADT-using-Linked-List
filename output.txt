@@ -1,0 +1,3 @@
+Sum of polynomials: 17x^9 + -10x^7 + 45x^5 + 13x^4 + -12x^3 + 15x^2
+Difference of polynomials: -17x^9 + 10x^7 + 17x^5 + -13x^4 + 8x^3 + -15x^2 + -3x^0
+Product of polynomials: 79x^18 + -160x^16 + 755x^14 + 221x^13 + -527x^12 + 107x^11 + 594x^10 + 534x^9 + -466x^8 + 571x^7 + 174x^6 + 173x^5 + 185x^4 + -124x^3 + 237x^2

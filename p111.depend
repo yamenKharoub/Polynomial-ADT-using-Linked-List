@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1731790211 source:c:\users\kharo\onedrive\ÓØÍ ÇáãßÊÈ\bzu\data structure\p111\main.c
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+	<string.h>
+	<ctype.h>
+
